@@ -312,13 +312,13 @@ A file and format utility project.
 
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Dharsh606&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true"
+    src="https://github-stats-extended.vercel.app/api?username=Dharsh606&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true"
     alt="GitHub Statistics"
   />
 
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dharsh606&layout=compact&theme=transparent&hide_border=true&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dharsh606&layout=compact&theme=transparent&hide_border=true&langs_count=8"
     alt="Most Used Languages"
   />
 
@@ -338,7 +338,7 @@ A file and format utility project.
 
   <img
     width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Dharsh606&theme=github-compact&hide_border=true&area=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Dharsh606&theme=github-compact&hide_border=true&area=true"
     alt="GitHub Contribution Activity"
   />
 
