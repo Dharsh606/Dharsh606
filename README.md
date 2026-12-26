@@ -13,7 +13,7 @@
     and turning unconventional ideas into useful solutions.
   </p>
 
-  <a href="https://github.com/codeandchaos-studio">CODE & CHAOS STUDIO</a>
+  <a href="https://codeandchaos.dpdns.org/">CODE & CHAOS STUDIO</a>
   &nbsp; • &nbsp;
   <a href="https://dharshanvportfolio.netlify.app/">PORTFOLIO</a>
   &nbsp; • &nbsp;
@@ -27,7 +27,7 @@
 
 I'm a software developer focused on building practical software, exploring emerging technologies, and turning ideas into real-world digital products.
 
-As the **Founder of [CODE & CHAOS Studio](https://github.com/codeandchaos-studio)**, I work on developing original software, open-source applications, developer tools, and experimental web projects.
+As the **Founder of [CODE & CHAOS Studio](https://codeandchaos.dpdns.org/)**, I work on developing original software, open-source applications, developer tools, and experimental web projects.
 
 I enjoy working across the development process — from exploring an idea and designing its experience to engineering, building, and shipping the final product.
 
@@ -367,7 +367,7 @@ A file and format utility project.
     <img src="https://img.shields.io/badge/Portfolio-Explore-181717?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 
-  <a href="https://github.com/codeandchaos-studio">
+  <a href="https://codeandchaos.dpdns.org/">
     <img src="https://img.shields.io/badge/CODE%20%26%20CHAOS-Studio-000000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
