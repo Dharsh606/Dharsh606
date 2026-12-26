@@ -31,4 +31,18 @@
 
 </div>
 
+## About Me
+
+I'm a software developer focused on building practical software, exploring new technologies, and turning ideas into real-world digital products.
+
+As the **Founder of [CODE & CHAOS Studio](https://github.com/codeandchaos-studio)**, I work on developing original software, open-source applications, developer tools, and experimental web projects.
+
+I enjoy working across the development process — from exploring an idea and designing its experience to engineering, building, and shipping the final product.
+
+**What I focus on**
+- Building useful software and digital products.
+- Developing and contributing to open-source projects.
+- Exploring modern web technologies and software engineering.
+- Experimenting with unconventional ideas and solutions.
+- Creating projects that solve practical problems.
 ---
